@@ -95,10 +95,6 @@ Then open `Book_recs.ipynb` in Jupyter, VS Code, or Google Colab and run the cel
 - Use a validation set or cross-validation for model selection.
 - Evaluate ranking quality against the full catalogue.
 
-## Contributors / Group Members
-
-- **Adedipe Teminioluwa Joshua 24/0140** (model development, evaluation, report)
-- **Adedeji Samod Adebayo 24/0698** (github repo and readme)
 
 
 ## Acknowledgements
